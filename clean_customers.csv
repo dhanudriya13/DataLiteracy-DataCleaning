@@ -1,0 +1,10 @@
+customer_id,name,city,gender,age,monthly_income,purchase_date,amount_spent
+C001,Alice Tan,Kuala Lumpur,Female,29,2500.00,2024-01-15,120.50
+C002,Bob Lee,Kuala Lumpur,Male,34,2700.00,2024-01-15,85.00
+C003,Chen Wei,Kuala Lumpur,Male,36,3100.00,2024-01-20,200.00
+C004,Priya Nair,Penang,Female,41,4100.00,2024-02-01,150.75
+C005,David Lim,Penang,Male,36,2800.00,2024-02-10,95.20
+C006,Siti Aminah,Kuala Lumpur,Female,36,3300.00,2024-02-15,300.00
+C007,Raj Kumar,Penang,Male,38,3100.00,2024-03-01,175.00
+C008,Mei Ling,Kuala Lumpur,Female,27,3100.00,2024-03-05,60.00
+C012,James Tan,Kuala Lumpur,Male,52,3800.00,2024-03-20,420.00

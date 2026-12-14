@@ -1,0 +1,14 @@
+Customer_ID, Name ,City,Gender,Age,Monthly_Income,Purchase_Date,Amount_Spent
+C001,  alice tan  ,kuala lumpur,F,29,"$2,500",2024-01-15,120.50
+C002,BOB LEE,Kuala Lumpur ,male,34,2700,15/01/2024,$85.00
+C003,chen wei,KL,M,,3100,Jan 20 2024,200
+C004, Priya Nair ,Penang,female,41,"$4,100.00",2024-02-01,150.75
+C002,bob lee,KUALA LUMPUR,MALE,34,2700,15/01/2024,85
+C005,David Lim,penang,M,-3,2800,2024-02-10,95.20
+C006,Siti Aminah, KL ,Female,150,3300,2024-02-15,300
+C007,Raj Kumar,Penang,male,38,,2024-03-01,175.00
+C008,Mei Ling,Kuala Lumpur,F,27,-500,2024-03-05,60
+C009,,Penang,M,33,2600,2024-03-08,110
+C010,Ahmad Zaki,KL,male,45,3600,2024-13-40,140
+C011,Sarah Wong,penang,F,31,2950,08/03/2024,
+C012,James Tan,Kuala Lumpur,M,52,"$3,800",2024-03-20,$420.00
